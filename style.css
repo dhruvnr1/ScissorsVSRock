@@ -1,0 +1,41 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #e3f7ff;
+  font-family: sans-serif;
+}
+
+#ui {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#score {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+#restart {
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: white;
+}
+
+.hidden { display: none; }
+
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
